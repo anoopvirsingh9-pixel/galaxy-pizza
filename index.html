@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Pizza | Auckland</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Poppins;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+}
+
+/* NAV */
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(0,0,0,0.75);
+backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:800;
+color:#ffb703;
+}
+
+.logo span{color:#ff3c38}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#ffb703;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.pexels.com/photos/315755/pexels-photo-315755.jpeg');
+background-size:cover;
+background-position:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+}
+
+.hero h1 span{color:#ffb703}
+
+.hero p{
+max-width:650px;
+margin:20px auto;
+opacity:0.85;
+}
+
+.btn{
+padding:14px 28px;
+border-radius:30px;
+display:inline-block;
+text-decoration:none;
+margin:10px;
+font-weight:600;
+}
+
+.btn1{background:#ff3c38;color:white}
+.btn2{border:2px solid white;color:white}
+
+/* SECTIONS */
+section{
+padding:100px 8%;
+}
+
+.title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.title h2{
+font-size:2.6rem;
+color:#ffb703;
+}
+
+/* ABOUT */
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+/* MENU */
+.menu{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card div{
+padding:15px;
+}
+
+.price{
+color:#ffb703;
+font-weight:700;
+}
+
+/* DEAL */
+.deal{
+background:linear-gradient(135deg,#ff3c38,#ffb703);
+padding:60px;
+text-align:center;
+border-radius:20px;
+}
+
+/* LOCATIONS */
+.locations{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.box{
+background:#1b1b1b;
+padding:25px;
+border-radius:15px;
+}
+
+/* CONTACT */
+form{
+max-width:500px;
+margin:auto;
+display:grid;
+gap:10px;
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:10px;
+background:#222;
+color:white;
+}
+
+button{
+padding:12px;
+border:none;
+background:#ff3c38;
+color:white;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+background:#000;
+margin-top:50px;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+.about{grid-template-columns:1fr}
+.hero h1{font-size:2.5rem}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Galaxy <span>Pizza</span></div>
+
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#deal">Deals</a>
+<a href="#locations">Locations</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div>
+<h1>Fresh Pizza in <span>Auckland</span></h1>
+<p>Indian fusion flavours, fresh ingredients, fast delivery & takeaway from Papakura & Avondale.</p>
+<a class="btn btn1" href="#menu">View Menu</a>
+<a class="btn btn2" href="#contact">Order Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="title"><h2>About Us</h2></div>
+
+<div class="about">
+<img src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg">
+
+<div>
+<p>
+Galaxy Pizza serves high-quality, fresh pizzas across South Auckland.
+We focus on flavour, speed, and customer satisfaction.
+</p>
+<br>
+<p>
+Available 7 days a week for pickup & delivery.
+</p>
+</div>
+</div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+<div class="title"><h2>Menu</h2></div>
+
+<div class="menu">
+
+<div class="card">
+<img src="https://images.pexels.com/photos/905847/pexels-photo-905847.jpeg">
+<div>
+<h3>Butter Chicken Pizza</h3>
+<p class="price">$18 - $22</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/4109084/pexels-photo-4109084.jpeg">
+<div>
+<h3>Peri Peri Chicken</h3>
+<p class="price">$16 - $21</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.pexels.com/photos/2619967/pexels-photo-2619967.jpeg">
+<div>
+<h3>Classic Pepperoni</h3>
+<p class="price">$10 - $18</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- DEAL -->
+<section id="deal">
+<div class="deal">
+<h2>Weekend Special</h2>
+<p>2 Large Pizzas for $35 (Friday & Saturday)</p>
+</div>
+</section>
+
+<!-- LOCATIONS -->
+<section id="locations">
+<div class="title"><h2>Locations</h2></div>
+
+<div class="locations">
+
+<div class="box">
+<h3>Papakura</h3>
+<p>16 East Street</p>
+<p>09 299 9001</p>
+<p>11am - 10pm</p>
+</div>
+
+<div class="box">
+<h3>Avondale</h3>
+<p>12/2 Lansford Crescent</p>
+<p>09 212 2123</p>
+<p>11am - 10pm</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="title"><h2>Contact</h2></div>
+
+<form onsubmit="send(event)">
+<input placeholder="Name" required>
+<input placeholder="Email" required>
+<textarea placeholder="Message"></textarea>
+<button>Send Message</button>
+</form>
+</section>
+
+<footer>
+Galaxy Pizza © 2026 | Fresh • Fast • Delicious
+</footer>
+
+<script>
+function send(e){
+e.preventDefault();
+alert("Message sent! Galaxy Pizza will contact you soon.");
+}
+</script>
+
+</body>
+</html>
